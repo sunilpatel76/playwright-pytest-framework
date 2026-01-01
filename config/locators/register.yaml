@@ -1,0 +1,22 @@
+register:
+  create_account:
+    first_name:
+      type: css
+      id: "input#first_name"
+      value: "test"
+    last_name:
+      type: css
+      id: "input#last_name"
+      value: "user"
+    email:
+      type: css
+      id: "input#email"
+      value: "test.user@test.com"
+    password:
+      type: css
+      id: "input#password"
+      value: "secret123"
+    submit:
+      type: css
+      id: "#create_customer > div.action_bottom"
+      action: click

@@ -1,0 +1,4 @@
+browser: chromium
+headless: false
+timeout: 30000
+base_url: https://sauce-demo.myshopify.com
